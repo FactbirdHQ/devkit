@@ -272,9 +272,6 @@ Always set:
 | `settings` | `base` from `biome/settings.nix`, and `$schema` for the running Biome | Becomes `programs.biome.settings`. |
 | `configFile` | read-only | `programs.biome.settings` rendered as `biome.json`. |
 
-It also sets `programs.biome.validate.schema` to the schema in
-`programs.biome.package.src`, at `mkDefault`.
-
 **`devkit.rustfmt`**
 
 | Option | Default | Effect |
