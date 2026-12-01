@@ -48,10 +48,6 @@ in {
     programs.biome = {
       enable = true;
       inherit (cfg) settings;
-      # treefmt-nix knows the schemas of a few Biome releases and falls back
-      # to an older one otherwise. The schema in Biome's own source always
-      # matches the Biome that runs.
-      validate.schema = lib.mkDefault "${biome.package.src}/packages/@biomejs/biome/configuration_schema.json";
     };
 
     devkit.biome.configFile = (pkgs.formats.json {}).generate "biome.json" biome.settings;
